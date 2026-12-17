@@ -37,7 +37,7 @@ Users can enter a city name and view its current weather conditions. The applica
 
 1. Clone this repository:
 
-   `git clone 
+   `git clone https://github.com/Lunga26842/Weather-Forecast-Application.git
 
 2. Navigate into the project folder:
    `cd weather_app`
